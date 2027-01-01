@@ -12,16 +12,13 @@ Save files are read locally and never modified. Northern Province save detection
 
 ## Reading your progress
 
-- **Collectibles and Challenges** cover both acts in each province. Challenges are tracked manually.
-- **Deck of 52** shows recognized captured and killed targets. Mark missed targets or flag entries to revisit.
+- **Collectibles** cover both acts in each province. Use Remaining, Completed or All locations.
+- **Challenges** includes 16 in the south and 13 in the north. Win once for credit, then replay to improve your record. Select ☆ Favorite to keep a challenge handy across save slots in this browser. The tracker shows goals, rewards and personal bests where available. **Unconfirmed** means the tracker couldn’t verify a win. You can mark one yourself. So far, only Cargo Carrier has been verified with a real save.
+- **Deck of 52** shows recognized captured and killed targets. You can also mark missed targets.
 - **Contracts** shows four faction checklists side by side. An imported save supplies current-act faction progress. Review earlier acts manually. The Ace has a separate intel requirement. Faction hostility can prevent offers.
 - **Rewards** estimates Xbox milestones from both provinces, including manual edits.
 
 Browser edits are separate for each version of a save slot. Restore from save discards those edits. The offline HTML contains the tracker only and does not include your save or checklist.
-
-## Hosting
-
-The entire tracker is in `index.html`. Open it directly or publish the repository root with GitHub Pages. No build tools or external dependencies are required.
 
 ## Credits
 
